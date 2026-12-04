@@ -1257,6 +1257,12 @@ export function Toolbar({ editor }: { editor: Editor }) {
             >
               {Icons.copy} Copy guide
             </button>
+            <button
+              type="button"
+              onClick={() => window.open('https://luckycowmoo.github.io/', '_blank', 'noopener,noreferrer')}
+            >
+              Other projects
+            </button>
           </div>
         </div>
       )}
