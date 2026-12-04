@@ -1259,6 +1259,7 @@ export function Toolbar({ editor }: { editor: Editor }) {
             </button>
             <button
               type="button"
+              className="full-accent"
               onClick={() => window.open('https://luckycowmoo.github.io/', '_blank', 'noopener,noreferrer')}
             >
               Other projects

@@ -586,6 +586,19 @@ canvas.icon-shape {
   border-color: transparent;
 }
 
+.panel-actions button.full-accent {
+  flex: 1 0 100%;
+  background: var(--ui-active);
+  color: var(--ui-active-fg);
+  border-color: transparent;
+}
+
+.panel-actions button.full-accent:hover {
+  background: var(--ui-hover);
+  color: var(--ui-fg);
+  border-color: var(--ui-border);
+}
+
 .panel-actions .icon {
   width: 16px;
   height: 16px;
